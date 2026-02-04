@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* CENTER THE CARD */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 60px);
+}
+
+.card {
+    width: 320px;
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+.card h3 {
+    margin: 12px 0 4px;
+}
+
+.role {
+    color: #777;
+    font-size: 14px;
+}
+
+.location {
+    font-size: 13px;
+    color: #999;
+    margin-bottom: 10px;
+}
+
+.social {
+    margin: 10px 0;
+}
+
+.social span {
+    margin: 0 6px;
+    font-weight: bold;
+}
+
+.contact {
+    background: #000;
+    color: #fff;
+    padding: 12px;
+}
