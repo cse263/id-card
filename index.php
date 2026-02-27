@@ -13,7 +13,7 @@
     <div class="card">
         <img src="images/profile.jpg" alt="Profile Image">
 
-        <h3>Ark Rawat</h3>
+        <h3>Vikesh Rawat</h3>
         <p class="role">Site Reliability Engineer (SRE)</p>
         <p class="location">Delhi</p>
 
